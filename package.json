@@ -1,0 +1,48 @@
+{
+  "name": "@easypayment/qr-code-generator",
+  "version": "1.0.0",
+  "description": "QR Code generator package for Easy Payment Gateway - generate payment QR codes, batch processing, logo overlay, and PDF export",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "easypayment",
+    "payment-gateway",
+    "qr-code",
+    "qrcode",
+    "pdf",
+    "batch",
+    "logo",
+    "payment"
+  ],
+  "author": "Easy Payment",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/easypayment/qr-code-generator"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.3",
+    "sharp": "^0.33.3",
+    "pdfkit": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "@types/sharp": "^0.32.0",
+    "@types/pdfkit": "^0.13.4",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
